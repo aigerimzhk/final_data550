@@ -23,7 +23,15 @@
 
 # To create a report
 
+
 - run `make Heart-Disease-Report.html`
 
 This generates the final HTML report, which compares patient characteristics 
 by heart disease status and examines the relationship between age and ST depression
+
+# To synchronize package repository
+
+
+Before generating the report, run `make install` in the terminal from the project directory.
+
+This will restore the package versions listed in the renv.lock file.

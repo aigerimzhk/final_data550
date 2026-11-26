@@ -13,3 +13,7 @@ Heart-Disease-Report.html: Heart-Disease-Report.Rmd render_report.R output/table
 .PHONY: clean
 clean:
 	rm -f output/*.rds && rm -f Heart-Disease-Report.html
+	
+.PHONY: install
+install: 
+	Rscript -e "renv::restore(prompt = FALSE)"
