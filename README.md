@@ -35,3 +35,32 @@ by heart disease status and examines the relationship between age and ST depress
 Before generating the report, run `make install` in the terminal from the project directory.
 
 This will restore the package versions listed in the renv.lock file.
+
+# To reproduce the report using Docker
+
+For automated report generation navigate to project directory and run:
+
+For Windows users:
+
+`make docker-report-windows`
+
+For Mac and Linux users:
+
+`make docker-report`
+
+The Docker image will be automatically downloaded from DockerHub.
+The report will be generated and saved as **Heart-Disease-Report.html** in the
+**report** directory.
+
+
+The Docker image is publicly available at:
+
+https://hub.docker.com/r/aigerimzhk/heart-disease
+
+# To build the Docker image locally
+
+Run `docker build -t heart-disease .`
+
+This command builds the image using the Dockerfile provided in this repository.
+
+You can skip this step if you only want to generate the original automated report.
